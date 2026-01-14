@@ -1,0 +1,8 @@
+{
+  "name": "House of Engagement",
+  "description": "Een creatief bureau dat merken koppelt aan cultuurbepalende creators door middel van entertainment-gedreven campagnes.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
